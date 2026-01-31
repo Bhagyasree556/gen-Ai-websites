@@ -1,0 +1,11 @@
+.parent{
+    background-color: pink;
+    width : 80%;
+    color: white;
+
+}
+.child{
+    background-color: skyblue;
+    width:50%;
+    color:black;
+}
